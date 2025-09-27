@@ -1,0 +1,69 @@
+from pygame.math import Vector2
+
+# Screen
+SCREEN_WIDTH = 1280
+SCREEN_HEIGHT = 720
+TILE_SIZE = 64
+
+# Overlay Position
+OVERLAY_POSITIONS = {
+    'tool': (40, SCREEN_HEIGHT - 15),
+    'seed': (100, SCREEN_HEIGHT - 15)}
+
+PLAYER_TOOL_OFFSET = {
+    'left': Vector2(-50, 40),
+    'right': Vector2(50, 40),
+    'up': Vector2(0, -10),
+    'down': Vector2(0, 50)
+}
+
+LAYERS = {
+    'water': 0,
+    'ground': 1,
+    'soil': 2,
+    'soil water': 3,
+    'rain floor': 4,
+    'house bottom': 5,
+    'ground plant': 6,
+    'main': 7,
+    'house top': 8,
+    'fruit': 9,
+    'rain drops': 10
+}
+
+APPLE_POS = {
+    'Small' : [],
+    'Large': [(30, 24), (60, 65), (50, 50), (16, 40), (45, 50), (42, 70)]
+}
+
+ORANGE_POS = {
+    'Small': [(18, 17), (30, 37), (12, 50), (30, 45), (20, 30), (30,10)],
+    'Large': []
+}
+
+GROW_SPEED = {
+    'corn': 1,
+    'tomato': 0.8,
+    'carrot': 0.8,
+    'cabbage': 0.5,
+    'eggplant': 0.3
+}
+
+SALE_PRICES = {
+    'wood': 4,
+    'apple': 2,
+    'orange': 3,
+    'corn': 10,
+    'tomato': 20,
+    'carrot': 21,
+    'cabbage': 25,
+    'eggplant': 30
+}
+
+PUCHASE_PRICES = {
+    'corn': 4,
+    'tomato': 5,
+    'carrot': 6,
+    'cabbage': 7,
+    'eggplant': 15
+}
